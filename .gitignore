@@ -1,0 +1,99 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+wheels/
+*.egg
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# PEP 582
+__pypackages__/
+
+# pyenv
+.python-version
+
+# Playwright / browser caches
+.playwright/
+.cache/ms-playwright/
+.cache/
+
+# Logs and runtime data
+*.log
+data/*.log
+
+# Environment / secrets
+.env
+.env.*
+secrets.yml
+secrets.json
+local_settings.py
+
+# IDEs and editors
+.vscode/
+.vscode-test/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Testing, coverage, CI
+.coverage
+.coverage.*
+.pytest_cache/
+.tox/
+.nox/
+htmlcov/
+coverage.xml
+
+# Mypy / typing caches
+.mypy_cache/
+.pytype/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Sphinx
+docs/_build/
+
+# Misc
+*.pem
+*.key
+*.p12
+
+# Ignore generated distributions / build artifacts
+*.whl
+
+# Editor swap / temporary files
+*~
+*.swp
+*.swo
+
+# Logs created by the app (keep directory, ignore logs)
+data/optima.log
+
+# End of .gitignore

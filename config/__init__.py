@@ -1,0 +1,1 @@
+"""Project Optima — configuration layer."""

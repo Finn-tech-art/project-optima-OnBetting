@@ -1,0 +1,62 @@
+[project]
+name = "project-optima"
+version = "4.0.0"
+description = "Adaptive sports market intelligence system"
+requires-python = ">=3.11"
+dependencies = [
+    "pydantic>=2.0",
+    "pydantic-settings>=2.0",
+    "langgraph>=0.2",
+    "langchain-groq>=0.1",
+    "groq>=0.9",
+    "playwright>=1.44",
+    "qdrant-client>=1.9",
+    "sentence-transformers>=3.0",
+    "pandas>=2.0",
+    "numpy>=1.26",
+    "scipy>=1.13",
+    "scikit-learn>=1.4",
+    "PySide6>=6.7",
+    "matplotlib>=3.9",
+    "pyyaml>=6.0",
+    "loguru>=0.7",
+    "httpx>=0.27",
+    "psutil>=5.9",
+    "aiohttp>=3.9",
+    "beautifulsoup4>=4.12",
+    "python-dotenv>=1.0",
+    "apscheduler>=3.10",
+    "thefuzz>=0.22",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "pytest-asyncio>=0.23",
+    "pytest-mock>=3.12",
+    "ruff>=0.4",
+]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = [
+    "analytics",
+    "config",
+    "core",
+    "intelligence",
+    "memory",
+    "pipeline",
+    "scraper",
+    "ui",
+]

@@ -1,0 +1,63 @@
+whitelisted_leagues:
+  - "Premier League"
+  - "La Liga"
+  - "Bundesliga"
+  - "Serie A"
+  - "Ligue 1"
+  - "Champions League"
+  - "Europa League"
+  - "Eredivisie"
+  - "Primeira Liga"
+  - "Brazilian Serie A"
+  - "MLS"
+  - "Scottish Premiership"
+
+volatile_leagues:
+  - "International Friendlies"
+  - "Carabao Cup"
+  - "FA Cup"
+  - "Copa del Rey"
+  - "DFB Pokal"
+  - "Coppa Italia"
+  - "Coupe de France"
+  - "EFL Trophy"
+  - "Nations League"
+
+high_scoring_leagues:
+  - "Bundesliga"
+  - "Eredivisie"
+  - "Brazilian Serie A"
+  - "MLS"
+
+# Leagues with reliable xG data on understat.com
+xg_supported_leagues:
+  - "Premier League"
+  - "La Liga"
+  - "Bundesliga"
+  - "Serie A"
+  - "Ligue 1"
+  - "Russian Premier League"
+
+# Betika league IDs (update when Betika changes their API)
+betika_league_ids:
+  premier_league: 39
+  la_liga: 140
+  bundesliga: 78
+  serie_a: 135
+  ligue_1: 61
+  champions_league: 2
+  europa_league: 3
+  eredivisie: 88
+
+# Pinnacle sport IDs
+pinnacle_sport_id: 29  # Soccer
+
+odds_range:
+  min: 1.15
+  max: 1.70
+  dnb_min: 1.08
+  dnb_max: 1.50
+  over_1_5_min: 1.20
+  over_1_5_max: 1.60
+  corners_min: 1.50
+  corners_max: 2.20

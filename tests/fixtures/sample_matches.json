@@ -1,0 +1,67 @@
+[
+  {
+    "match_id": "arsenal_crystal_palace_20250120",
+    "home_team": "Arsenal",
+    "away_team": "Crystal Palace",
+    "league": "Premier League",
+    "kick_off": "2025-01-20T20:00:00+00:00",
+    "odds": {
+      "home_win": 1.22,
+      "draw": 6.50,
+      "away_win": 12.00
+    },
+    "bookmaker": "betika"
+  },
+  {
+    "match_id": "real_madrid_getafe_20250121",
+    "home_team": "Real Madrid",
+    "away_team": "Getafe",
+    "league": "La Liga",
+    "kick_off": "2025-01-21T21:00:00+00:00",
+    "odds": {
+      "home_win": 1.18,
+      "draw": 7.00,
+      "away_win": 14.00
+    },
+    "bookmaker": "betika"
+  },
+  {
+    "match_id": "bayern_bochum_20250122",
+    "home_team": "Bayern Munich",
+    "away_team": "VfL Bochum",
+    "league": "Bundesliga",
+    "kick_off": "2025-01-22T18:30:00+00:00",
+    "odds": {
+      "home_win": 1.15,
+      "draw": 8.00,
+      "away_win": 16.00
+    },
+    "bookmaker": "betika"
+  },
+  {
+    "match_id": "psg_toulouse_20250123",
+    "home_team": "PSG",
+    "away_team": "Toulouse",
+    "league": "Ligue 1",
+    "kick_off": "2025-01-23T20:45:00+00:00",
+    "odds": {
+      "home_win": 1.25,
+      "draw": 6.00,
+      "away_win": 10.00
+    },
+    "bookmaker": "betika"
+  },
+  {
+    "match_id": "inter_verona_20250124",
+    "home_team": "Inter Milan",
+    "away_team": "Hellas Verona",
+    "league": "Serie A",
+    "kick_off": "2025-01-24T19:00:00+00:00",
+    "odds": {
+      "home_win": 1.20,
+      "draw": 6.50,
+      "away_win": 13.00
+    },
+    "bookmaker": "betika"
+  }
+]
